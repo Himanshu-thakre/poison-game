@@ -4,7 +4,7 @@ const app = express();
 const PORT = 6767;
 
 app.use(cors({
-    origin: "https://your-project.netlify.app"
+    origin: "https://poisongame.netlify.app"
 }));
 
 app.use(express.json());
