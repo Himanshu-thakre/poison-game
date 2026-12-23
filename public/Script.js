@@ -254,13 +254,12 @@ if (player1) {
         [JSON.stringify({ id, roomCode })],
         { type: "application/json" }
     );
-
     const result = navigator.sendBeacon(
         "https://poison-game.onrender.com/api/expire-room",
         blob
     );
 
-    console.log("Beacon queued:", result);
+     location.reload();
 });
 
     async function update() {
