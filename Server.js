@@ -4,7 +4,10 @@ const app = express();
 const PORT = 6767;
 
 app.use(cors({
-    origin: "https://poisongame.netlify.app"
+    origin: "https://poisongame.netlify.app",
+    credentials: true,
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
 app.use(express.json());
