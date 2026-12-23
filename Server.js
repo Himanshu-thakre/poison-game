@@ -1,6 +1,11 @@
 const express = require("express");
+const cors = require("cors");
 const app = express();
 const PORT = 6767;
+
+app.use(cors({
+    origin: "https://your-project.netlify.app"
+}));
 
 app.use(express.json());
 
