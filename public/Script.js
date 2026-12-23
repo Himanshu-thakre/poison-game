@@ -249,14 +249,7 @@ if (player1) {
     };
     call();
 
-    // const blob = new Blob([JSON.stringify({ id, roomCode })], { type: "application/json" });
-    // window.addEventListener("pagehide", () => {
-    //     window.location.replace("/Index.html");
-    //     navigator.sendBeacon("https://poison-game.onrender.com/api/expire-room", blob);
-    // });
-
     window.addEventListener("pagehide", (event) => {
-
     const blob = new Blob(
         [JSON.stringify({ id, roomCode })],
         { type: "application/json" }
