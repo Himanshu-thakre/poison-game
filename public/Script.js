@@ -252,7 +252,7 @@ if (player1) {
     const blob = new Blob([JSON.stringify({ id, roomCode })], { type: "application/json" });
     window.addEventListener("pagehide", () => {
         window.location.replace("/Index.html");
-        navigator.sendBeacon("/api/expire-room", blob);
+        navigator.sendBeacon("https://poison-game.onrender.com/api/expire-room", blob);
     });
 
     async function update() {
