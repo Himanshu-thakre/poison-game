@@ -78,7 +78,7 @@ function createRoom() {
         const avatar = (sessionStorage.getItem("avatar") == undefined) ? 1 : Number(sessionStorage.getItem("avatar"));
         const call = async () => {
             let roomCode;
-            const res = await fetch("/api/create-room", {
+            const res = await fetch("https://poison-game.onrender.com/api/create-room", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -122,7 +122,7 @@ function enter() {
     sessionStorage.setItem("roomCode", roomCode);
     sessionStorage.setItem("id", 2);
     const call = async () => {
-        const res = await fetch("/api/join-room", {
+        const res = await fetch("https://poison-game.onrender.com/api/join-room", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -153,7 +153,7 @@ if (message) {
     displayCode.textContent = `ROOM CODE: ${roomCode}`;
 
     const call = async () => {
-        const res = await fetch("/api/room-info", {
+        const res = await fetch("https://poison-game.onrender.com/api/room-info", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -229,7 +229,7 @@ if (player1) {
     }
 
     async function call() {
-        const res = await fetch("/api/room-info", {
+        const res = await fetch("https://poison-game.onrender.com/api/room-info", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -256,7 +256,7 @@ if (player1) {
     });
 
     async function update() {
-        const res = await fetch("/api/update", {
+        const res = await fetch("https://poison-game.onrender.com/api/update", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -272,7 +272,7 @@ if (player1) {
         fetchingView1 = true;
 
         try {
-            const res = await fetch("/api/room-info", {
+            const res = await fetch("https://poison-game.onrender.com/api/room-info", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -354,7 +354,7 @@ if (player1) {
         fetchingView2 = true;
 
         try {
-            const res = await fetch("/api/room-info", {
+            const res = await fetch("https://poison-game.onrender.com/api/room-info", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -434,7 +434,7 @@ if (player1) {
     }
 
     async function noteMove(move) {
-        const res = await fetch("/api/move", {
+        const res = await fetch("https://poison-game.onrender.com/api/move", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -450,7 +450,7 @@ if (player1) {
         fetchingCheckTurn1 = true;
 
         try {
-            const res = await fetch("/api/room-info", {
+            const res = await fetch("https://poison-game.onrender.com/api/room-info", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -482,7 +482,7 @@ if (player1) {
         fetching = true;
 
         try {
-            const res = await fetch("/api/room-info", {
+            const res = await fetch("https://poison-game.onrender.com/api/room-info", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -698,7 +698,7 @@ if (player1) {
         fetchingCheckTurn2 = true;
 
         try {
-            const res = await fetch("/api/room-info", {
+            const res = await fetch("https://poison-game.onrender.com/api/room-info", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
